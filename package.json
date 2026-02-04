@@ -1,0 +1,7 @@
+{
+  
+"scripts": {
+  "sass": "sass src/styles/main.scss dist/styles/main.css"
+}
+  
+}
